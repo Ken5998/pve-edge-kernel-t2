@@ -4,9 +4,9 @@ Date: Mon, 11 May 2026 10:29:19 +0200
 Subject: [PATCH] Add T2 support
 
 ---
- Makefile                         | 2 +-
- debian/rules.d/config-amd64.opts | 6 ++++++
- 2 files changed, 7 insertions(+), 1 deletion(-)
+ Makefile                         |  2 +-
+ debian/rules.d/config-amd64.opts | 14 ++++++++++++++
+ 2 files changed, 15 insertions(+), 1 deletion(-)
 
 diff --git a/Makefile b/Makefile
 index 6815089..2b5caea 100644
@@ -25,16 +25,23 @@ diff --git a/debian/rules.d/config-amd64.opts b/debian/rules.d/config-amd64.opts
 index 3d5f8ec..47655fb 100644
 --- a/debian/rules.d/config-amd64.opts
 +++ b/debian/rules.d/config-amd64.opts
-@@ -7,3 +7,9 @@
+@@ -7,3 +7,17 @@
  -e CONFIG_ARCH_HAS_CPU_FINALIZE_INIT
  -d CONFIG_GDS_FORCE_MITIGATION
  -d KVM_INTEL_PROVE_VE
++-m CONFIG_T2BCE_CORE
++-m CONFIG_T2BCE_VHCI
++-m CONFIG_T2BCE_AUDIO
++-m CONFIG_T2BCE_DMA
++-m CONFIG_T2BCE_AVE
++-m CONFIG_APPLE_GMUX
 +-m CONFIG_HID_APPLETB_BL
 +-m CONFIG_HID_APPLETB_KBD
++-m CONFIG_HID_MAGICMOUSE
 +-m CONFIG_DRM_APPLETBDRM
 +-m CONFIG_BT_HCIBCM4377
-+-m CONFIG_APPLE_BCE
++-m CONFIG_SENSORS_APPLESMC
 +-m CONFIG_APFS_FS
++-e CONFIG_STAGING
 -- 
 2.52.0
-
